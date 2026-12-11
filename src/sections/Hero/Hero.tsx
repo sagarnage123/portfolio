@@ -123,7 +123,7 @@ function Hero() {
                 hover:bg-white/20
                active:scale-[0.98]
               "
-                            
+
                         >
                             Resume
                         </a>
@@ -143,7 +143,7 @@ function Hero() {
                     >
                         <div>
                             <span className="font-semibold text-white">
-                                1000+
+                                1100+
                             </span>{" "}
                             Problems Solved
                         </div>

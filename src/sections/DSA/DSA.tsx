@@ -64,7 +64,7 @@ function DSA() {
                     },
 
                     {
-                        value: "1000+",
+                        value: "1100+",
                         label: "Problems Solved",
                     },
 
